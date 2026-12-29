@@ -10,7 +10,7 @@
   "license": "ISC",
   "dependencies": {
     "axios": "^0.21.1",
-    "discord.js": "^14.15.3",
+    "discord.js": "^14.29.0",
     "mysql": "^2.18.1"
   }
 }
